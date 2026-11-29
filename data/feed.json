@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-11-29",
   "synthetic": false,
   "pipeline": {
     "proposed": 102,
@@ -1486,17 +1486,17 @@
     {
       "seq": 1,
       "month": "2026-11",
-      "agent": "scout",
-      "verb": "read",
-      "object": "pubmed",
-      "outcome": "pass"
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06193",
+      "outcome": "fail"
     },
     {
       "seq": 2,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05722",
+      "object": "LIT-06194",
       "outcome": "fail"
     },
     {
@@ -1504,31 +1504,31 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05723",
-      "outcome": "pass"
+      "object": "LIT-06195",
+      "outcome": "fail"
     },
     {
       "seq": 4,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05724",
-      "outcome": "fail"
+      "object": "LIT-06196",
+      "outcome": "pass"
     },
     {
       "seq": 5,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05725",
-      "outcome": "pass"
+      "object": "LIT-06197",
+      "outcome": "fail"
     },
     {
       "seq": 6,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05726",
+      "object": "LIT-06198",
       "outcome": "fail"
     },
     {
@@ -1536,7 +1536,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05727",
+      "object": "LIT-06199",
       "outcome": "fail"
     },
     {
@@ -1544,7 +1544,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05728",
+      "object": "LIT-06200",
       "outcome": "fail"
     },
     {
@@ -1552,7 +1552,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05729",
+      "object": "LIT-06201",
       "outcome": "fail"
     },
     {
@@ -1560,7 +1560,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05730",
+      "object": "LIT-06202",
       "outcome": "fail"
     },
     {
@@ -1568,23 +1568,23 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05731",
-      "outcome": "fail"
+      "object": "LIT-06203",
+      "outcome": "pass"
     },
     {
       "seq": 12,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05732",
-      "outcome": "pass"
+      "object": "LIT-06204",
+      "outcome": "fail"
     },
     {
       "seq": 13,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05733",
+      "object": "LIT-06205",
       "outcome": "pass"
     },
     {
@@ -1592,31 +1592,31 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05734",
-      "outcome": "pass"
+      "object": "LIT-06206",
+      "outcome": "fail"
     },
     {
       "seq": 15,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05735",
-      "outcome": "fail"
+      "object": "LIT-06207",
+      "outcome": "pass"
     },
     {
       "seq": 16,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05736",
-      "outcome": "pass"
+      "object": "LIT-06208",
+      "outcome": "fail"
     },
     {
       "seq": 17,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05737",
+      "object": "LIT-06209",
       "outcome": "fail"
     },
     {
@@ -1624,7 +1624,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05738",
+      "object": "LIT-06210",
       "outcome": "fail"
     },
     {
@@ -1632,7 +1632,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05739",
+      "object": "LIT-06211",
       "outcome": "fail"
     },
     {
@@ -1640,15 +1640,15 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05740",
-      "outcome": "pass"
+      "object": "LIT-06212",
+      "outcome": "fail"
     },
     {
       "seq": 21,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05741",
+      "object": "LIT-06213",
       "outcome": "fail"
     },
     {
@@ -1656,7 +1656,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05742",
+      "object": "LIT-06214",
       "outcome": "fail"
     },
     {
@@ -1664,15 +1664,15 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05743",
-      "outcome": "pass"
+      "object": "LIT-06215",
+      "outcome": "fail"
     },
     {
       "seq": 24,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05744",
+      "object": "LIT-06216",
       "outcome": "fail"
     },
     {
@@ -1680,15 +1680,15 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05745",
-      "outcome": "pass"
+      "object": "LIT-06217",
+      "outcome": "fail"
     },
     {
       "seq": 26,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05746",
+      "object": "LIT-06218",
       "outcome": "fail"
     },
     {
@@ -1696,7 +1696,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05747",
+      "object": "LIT-06219",
       "outcome": "fail"
     },
     {
@@ -1704,15 +1704,15 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05748",
-      "outcome": "pass"
+      "object": "LIT-06220",
+      "outcome": "fail"
     },
     {
       "seq": 29,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05749",
+      "object": "LIT-06221",
       "outcome": "fail"
     },
     {
@@ -1720,15 +1720,15 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05750",
-      "outcome": "pass"
+      "object": "LIT-06222",
+      "outcome": "fail"
     },
     {
       "seq": 31,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05751",
+      "object": "LIT-06223",
       "outcome": "fail"
     },
     {
@@ -1736,7 +1736,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05752",
+      "object": "LIT-06224",
       "outcome": "fail"
     },
     {
@@ -1744,7 +1744,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05753",
+      "object": "LIT-06225",
       "outcome": "fail"
     },
     {
@@ -1752,7 +1752,7 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05754",
+      "object": "LIT-06226",
       "outcome": "fail"
     },
     {
@@ -1760,23 +1760,23 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05755",
-      "outcome": "pass"
+      "object": "LIT-06227",
+      "outcome": "fail"
     },
     {
       "seq": 36,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05756",
-      "outcome": "fail"
+      "object": "LIT-06228",
+      "outcome": "pass"
     },
     {
       "seq": 37,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05757",
+      "object": "LIT-06229",
       "outcome": "fail"
     },
     {
@@ -1784,15 +1784,15 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05758",
-      "outcome": "pass"
+      "object": "LIT-06230",
+      "outcome": "fail"
     },
     {
       "seq": 39,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05759",
+      "object": "LIT-06231",
       "outcome": "pass"
     },
     {
@@ -1800,595 +1800,35 @@
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05760",
-      "outcome": "fail"
+      "object": "LIT-06232",
+      "outcome": "pass"
     },
     {
       "seq": 41,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05761",
-      "outcome": "fail"
+      "object": "LIT-06233",
+      "outcome": "pass"
     },
     {
       "seq": 42,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05762",
-      "outcome": "fail"
+      "object": "LIT-06234",
+      "outcome": "pass"
     },
     {
       "seq": 43,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05763",
+      "object": "LIT-06235",
       "outcome": "fail"
     },
     {
       "seq": 44,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05764",
-      "outcome": "pass"
-    },
-    {
-      "seq": 45,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05765",
-      "outcome": "fail"
-    },
-    {
-      "seq": 46,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05766",
-      "outcome": "pass"
-    },
-    {
-      "seq": 47,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05767",
-      "outcome": "pass"
-    },
-    {
-      "seq": 48,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05768",
-      "outcome": "fail"
-    },
-    {
-      "seq": 49,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05769",
-      "outcome": "pass"
-    },
-    {
-      "seq": 50,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05770",
-      "outcome": "pass"
-    },
-    {
-      "seq": 51,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05771",
-      "outcome": "fail"
-    },
-    {
-      "seq": 52,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05772",
-      "outcome": "fail"
-    },
-    {
-      "seq": 53,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05773",
-      "outcome": "fail"
-    },
-    {
-      "seq": 54,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05774",
-      "outcome": "fail"
-    },
-    {
-      "seq": 55,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05775",
-      "outcome": "pass"
-    },
-    {
-      "seq": 56,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05776",
-      "outcome": "fail"
-    },
-    {
-      "seq": 57,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05777",
-      "outcome": "fail"
-    },
-    {
-      "seq": 58,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05778",
-      "outcome": "pass"
-    },
-    {
-      "seq": 59,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05779",
-      "outcome": "fail"
-    },
-    {
-      "seq": 60,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05780",
-      "outcome": "fail"
-    },
-    {
-      "seq": 61,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05781",
-      "outcome": "fail"
-    },
-    {
-      "seq": 62,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05782",
-      "outcome": "fail"
-    },
-    {
-      "seq": 63,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05783",
-      "outcome": "pass"
-    },
-    {
-      "seq": 64,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05784",
-      "outcome": "fail"
-    },
-    {
-      "seq": 65,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05785",
-      "outcome": "pass"
-    },
-    {
-      "seq": 66,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05786",
-      "outcome": "fail"
-    },
-    {
-      "seq": 67,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05787",
-      "outcome": "pass"
-    },
-    {
-      "seq": 68,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05788",
-      "outcome": "fail"
-    },
-    {
-      "seq": 69,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05789",
-      "outcome": "fail"
-    },
-    {
-      "seq": 70,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05790",
-      "outcome": "fail"
-    },
-    {
-      "seq": 71,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05791",
-      "outcome": "fail"
-    },
-    {
-      "seq": 72,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05792",
-      "outcome": "fail"
-    },
-    {
-      "seq": 73,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05793",
-      "outcome": "fail"
-    },
-    {
-      "seq": 74,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05794",
-      "outcome": "fail"
-    },
-    {
-      "seq": 75,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05795",
-      "outcome": "fail"
-    },
-    {
-      "seq": 76,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05796",
-      "outcome": "pass"
-    },
-    {
-      "seq": 77,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05797",
-      "outcome": "fail"
-    },
-    {
-      "seq": 78,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05798",
-      "outcome": "pass"
-    },
-    {
-      "seq": 79,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05799",
-      "outcome": "pass"
-    },
-    {
-      "seq": 80,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05800",
-      "outcome": "fail"
-    },
-    {
-      "seq": 81,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05801",
-      "outcome": "fail"
-    },
-    {
-      "seq": 82,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05802",
-      "outcome": "fail"
-    },
-    {
-      "seq": 83,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05803",
-      "outcome": "pass"
-    },
-    {
-      "seq": 84,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05804",
-      "outcome": "pass"
-    },
-    {
-      "seq": 85,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05805",
-      "outcome": "pass"
-    },
-    {
-      "seq": 86,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05806",
-      "outcome": "fail"
-    },
-    {
-      "seq": 87,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05807",
-      "outcome": "fail"
-    },
-    {
-      "seq": 88,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05808",
-      "outcome": "fail"
-    },
-    {
-      "seq": 89,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05809",
-      "outcome": "fail"
-    },
-    {
-      "seq": 90,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05810",
-      "outcome": "fail"
-    },
-    {
-      "seq": 91,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05811",
-      "outcome": "fail"
-    },
-    {
-      "seq": 92,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05812",
-      "outcome": "fail"
-    },
-    {
-      "seq": 93,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05813",
-      "outcome": "fail"
-    },
-    {
-      "seq": 94,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05814",
-      "outcome": "pass"
-    },
-    {
-      "seq": 95,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05815",
-      "outcome": "fail"
-    },
-    {
-      "seq": 96,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05816",
-      "outcome": "pass"
-    },
-    {
-      "seq": 97,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05817",
-      "outcome": "fail"
-    },
-    {
-      "seq": 98,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05818",
-      "outcome": "fail"
-    },
-    {
-      "seq": 99,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05819",
-      "outcome": "pass"
-    },
-    {
-      "seq": 100,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05820",
-      "outcome": "pass"
-    },
-    {
-      "seq": 101,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05821",
-      "outcome": "fail"
-    },
-    {
-      "seq": 102,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05822",
-      "outcome": "fail"
-    },
-    {
-      "seq": 103,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05823",
-      "outcome": "fail"
-    },
-    {
-      "seq": 104,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05824",
-      "outcome": "fail"
-    },
-    {
-      "seq": 105,
-      "month": "2026-11",
-      "agent": "scout",
-      "verb": "read",
-      "object": "openalex",
-      "outcome": "pass"
-    },
-    {
-      "seq": 106,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05825",
-      "outcome": "fail"
-    },
-    {
-      "seq": 107,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05826",
-      "outcome": "fail"
-    },
-    {
-      "seq": 108,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05827",
-      "outcome": "fail"
-    },
-    {
-      "seq": 109,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05828",
-      "outcome": "fail"
-    },
-    {
-      "seq": 110,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05829",
-      "outcome": "fail"
-    },
-    {
-      "seq": 111,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05830",
-      "outcome": "fail"
-    },
-    {
-      "seq": 112,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05831",
-      "outcome": "fail"
-    },
-    {
-      "seq": 113,
-      "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05832",
-      "outcome": "pass"
-    },
-    {
-      "seq": 114,
       "month": "2026-11",
       "agent": "scout",
       "verb": "read",
@@ -2396,971 +1836,1531 @@
       "outcome": "pass"
     },
     {
-      "seq": 115,
+      "seq": 45,
       "month": "2026-11",
       "agent": "screener",
       "verb": "screen",
-      "object": "LIT-05833",
+      "object": "LIT-06236",
       "outcome": "fail"
+    },
+    {
+      "seq": 46,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06237",
+      "outcome": "fail"
+    },
+    {
+      "seq": 47,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06238",
+      "outcome": "pass"
+    },
+    {
+      "seq": 48,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06239",
+      "outcome": "fail"
+    },
+    {
+      "seq": 49,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06240",
+      "outcome": "fail"
+    },
+    {
+      "seq": 50,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06241",
+      "outcome": "fail"
+    },
+    {
+      "seq": 51,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06242",
+      "outcome": "fail"
+    },
+    {
+      "seq": 52,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06243",
+      "outcome": "fail"
+    },
+    {
+      "seq": 53,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06244",
+      "outcome": "fail"
+    },
+    {
+      "seq": 54,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06245",
+      "outcome": "fail"
+    },
+    {
+      "seq": 55,
+      "month": "2026-11",
+      "agent": "screener",
+      "verb": "screen",
+      "object": "LIT-06246",
+      "outcome": "fail"
+    },
+    {
+      "seq": 56,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05894",
+      "outcome": "pass"
+    },
+    {
+      "seq": 57,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05898",
+      "outcome": "pass"
+    },
+    {
+      "seq": 58,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05900",
+      "outcome": "pass"
+    },
+    {
+      "seq": 59,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05905",
+      "outcome": "pass"
+    },
+    {
+      "seq": 60,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05908",
+      "outcome": "pass"
+    },
+    {
+      "seq": 61,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05909",
+      "outcome": "pass"
+    },
+    {
+      "seq": 62,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05911",
+      "outcome": "pass"
+    },
+    {
+      "seq": 63,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05912",
+      "outcome": "pass"
+    },
+    {
+      "seq": 64,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05913",
+      "outcome": "pass"
+    },
+    {
+      "seq": 65,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05920",
+      "outcome": "pass"
+    },
+    {
+      "seq": 66,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05926",
+      "outcome": "pass"
+    },
+    {
+      "seq": 67,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05927",
+      "outcome": "pass"
+    },
+    {
+      "seq": 68,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05928",
+      "outcome": "pass"
+    },
+    {
+      "seq": 69,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05929",
+      "outcome": "pass"
+    },
+    {
+      "seq": 70,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05931",
+      "outcome": "pass"
+    },
+    {
+      "seq": 71,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05937",
+      "outcome": "pass"
+    },
+    {
+      "seq": 72,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05942",
+      "outcome": "pass"
+    },
+    {
+      "seq": 73,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05943",
+      "outcome": "pass"
+    },
+    {
+      "seq": 74,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05946",
+      "outcome": "pass"
+    },
+    {
+      "seq": 75,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05947",
+      "outcome": "pass"
+    },
+    {
+      "seq": 76,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05951",
+      "outcome": "pass"
+    },
+    {
+      "seq": 77,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05952",
+      "outcome": "pass"
+    },
+    {
+      "seq": 78,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05954",
+      "outcome": "pass"
+    },
+    {
+      "seq": 79,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05960",
+      "outcome": "pass"
+    },
+    {
+      "seq": 80,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05961",
+      "outcome": "pass"
+    },
+    {
+      "seq": 81,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05969",
+      "outcome": "pass"
+    },
+    {
+      "seq": 82,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05974",
+      "outcome": "pass"
+    },
+    {
+      "seq": 83,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05976",
+      "outcome": "pass"
+    },
+    {
+      "seq": 84,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05979",
+      "outcome": "pass"
+    },
+    {
+      "seq": 85,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05981",
+      "outcome": "pass"
+    },
+    {
+      "seq": 86,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05987",
+      "outcome": "pass"
+    },
+    {
+      "seq": 87,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05991",
+      "outcome": "pass"
+    },
+    {
+      "seq": 88,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05993",
+      "outcome": "pass"
+    },
+    {
+      "seq": 89,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05994",
+      "outcome": "pass"
+    },
+    {
+      "seq": 90,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-05997",
+      "outcome": "pass"
+    },
+    {
+      "seq": 91,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06004",
+      "outcome": "pass"
+    },
+    {
+      "seq": 92,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06006",
+      "outcome": "pass"
+    },
+    {
+      "seq": 93,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06007",
+      "outcome": "pass"
+    },
+    {
+      "seq": 94,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06010",
+      "outcome": "pass"
+    },
+    {
+      "seq": 95,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06013",
+      "outcome": "pass"
+    },
+    {
+      "seq": 96,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06017",
+      "outcome": "pass"
+    },
+    {
+      "seq": 97,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06021",
+      "outcome": "pass"
+    },
+    {
+      "seq": 98,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06022",
+      "outcome": "pass"
+    },
+    {
+      "seq": 99,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06025",
+      "outcome": "pass"
+    },
+    {
+      "seq": 100,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06026",
+      "outcome": "pass"
+    },
+    {
+      "seq": 101,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06032",
+      "outcome": "pass"
+    },
+    {
+      "seq": 102,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06034",
+      "outcome": "pass"
+    },
+    {
+      "seq": 103,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06038",
+      "outcome": "pass"
+    },
+    {
+      "seq": 104,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06044",
+      "outcome": "pass"
+    },
+    {
+      "seq": 105,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06048",
+      "outcome": "pass"
+    },
+    {
+      "seq": 106,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06051",
+      "outcome": "pass"
+    },
+    {
+      "seq": 107,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06052",
+      "outcome": "pass"
+    },
+    {
+      "seq": 108,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06054",
+      "outcome": "pass"
+    },
+    {
+      "seq": 109,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06055",
+      "outcome": "pass"
+    },
+    {
+      "seq": 110,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06057",
+      "outcome": "pass"
+    },
+    {
+      "seq": 111,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06059",
+      "outcome": "pass"
+    },
+    {
+      "seq": 112,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06067",
+      "outcome": "pass"
+    },
+    {
+      "seq": 113,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06070",
+      "outcome": "pass"
+    },
+    {
+      "seq": 114,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06071",
+      "outcome": "pass"
+    },
+    {
+      "seq": 115,
+      "month": "2026-11",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06073",
+      "outcome": "pass"
     },
     {
       "seq": 116,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05834",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06074",
+      "outcome": "pass"
     },
     {
       "seq": 117,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05835",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06076",
       "outcome": "pass"
     },
     {
       "seq": 118,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05836",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06077",
       "outcome": "pass"
     },
     {
       "seq": 119,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05837",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06078",
       "outcome": "pass"
     },
     {
       "seq": 120,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05838",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06081",
       "outcome": "pass"
     },
     {
       "seq": 121,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05839",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06095",
+      "outcome": "pass"
     },
     {
       "seq": 122,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05840",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06101",
+      "outcome": "pass"
     },
     {
       "seq": 123,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05841",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06107",
+      "outcome": "pass"
     },
     {
       "seq": 124,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05842",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06121",
+      "outcome": "pass"
     },
     {
       "seq": 125,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05843",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06127",
       "outcome": "pass"
     },
     {
       "seq": 126,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05844",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06143",
       "outcome": "pass"
     },
     {
       "seq": 127,
       "month": "2026-11",
-      "agent": "scout",
-      "verb": "read",
-      "object": "arxiv",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06149",
       "outcome": "pass"
     },
     {
       "seq": 128,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05845",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06153",
+      "outcome": "pass"
     },
     {
       "seq": 129,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05846",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06154",
       "outcome": "pass"
     },
     {
       "seq": 130,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05847",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06156",
+      "outcome": "pass"
     },
     {
       "seq": 131,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05848",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06157",
+      "outcome": "pass"
     },
     {
       "seq": 132,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05849",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06159",
+      "outcome": "pass"
     },
     {
       "seq": 133,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05850",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06167",
+      "outcome": "pass"
     },
     {
       "seq": 134,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05851",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06169",
       "outcome": "pass"
     },
     {
       "seq": 135,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05852",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06171",
+      "outcome": "pass"
     },
     {
       "seq": 136,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05853",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06172",
+      "outcome": "pass"
     },
     {
       "seq": 137,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05854",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06179",
       "outcome": "pass"
     },
     {
       "seq": 138,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05855",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06180",
+      "outcome": "pass"
     },
     {
       "seq": 139,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05856",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06186",
+      "outcome": "pass"
     },
     {
       "seq": 140,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05857",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06188",
+      "outcome": "pass"
     },
     {
       "seq": 141,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05858",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06192",
+      "outcome": "pass"
     },
     {
       "seq": 142,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05859",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06196",
+      "outcome": "pass"
     },
     {
       "seq": 143,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05860",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06203",
+      "outcome": "pass"
     },
     {
       "seq": 144,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05861",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06205",
+      "outcome": "pass"
     },
     {
       "seq": 145,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05862",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06207",
+      "outcome": "pass"
     },
     {
       "seq": 146,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05863",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06228",
+      "outcome": "pass"
     },
     {
       "seq": 147,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05864",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06231",
+      "outcome": "pass"
     },
     {
       "seq": 148,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05865",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06232",
+      "outcome": "pass"
     },
     {
       "seq": 149,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05866",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06233",
+      "outcome": "pass"
     },
     {
       "seq": 150,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05867",
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06234",
       "outcome": "pass"
     },
     {
       "seq": 151,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05868",
-      "outcome": "fail"
+      "agent": "verifier",
+      "verb": "verify",
+      "object": "LIT-06238",
+      "outcome": "pass"
     },
     {
       "seq": 152,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05869",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05937",
+      "outcome": "pass"
     },
     {
       "seq": 153,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05870",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05937",
       "outcome": "pass"
     },
     {
       "seq": 154,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05871",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05946",
+      "outcome": "pass"
     },
     {
       "seq": 155,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05872",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05946",
+      "outcome": "pass"
     },
     {
       "seq": 156,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05873",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06077",
+      "outcome": "pass"
     },
     {
       "seq": 157,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05874",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06077",
+      "outcome": "pass"
     },
     {
       "seq": 158,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05875",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06186",
+      "outcome": "pass"
     },
     {
       "seq": 159,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05876",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06186",
+      "outcome": "pass"
     },
     {
       "seq": 160,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05877",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06188",
+      "outcome": "pass"
     },
     {
       "seq": 161,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05878",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06188",
+      "outcome": "pass"
     },
     {
       "seq": 162,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05879",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06203",
       "outcome": "pass"
     },
     {
       "seq": 163,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05880",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06203",
+      "outcome": "pass"
     },
     {
       "seq": 164,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05881",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06234",
+      "outcome": "pass"
     },
     {
       "seq": 165,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05882",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06234",
+      "outcome": "pass"
     },
     {
       "seq": 166,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05883",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05894",
       "outcome": "fail"
     },
     {
       "seq": 167,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05884",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05898",
       "outcome": "fail"
     },
     {
       "seq": 168,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05885",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05900",
       "outcome": "fail"
     },
     {
       "seq": 169,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05886",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05905",
       "outcome": "fail"
     },
     {
       "seq": 170,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05887",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05908",
       "outcome": "fail"
     },
     {
       "seq": 171,
       "month": "2026-11",
-      "agent": "screener",
-      "verb": "screen",
-      "object": "LIT-05888",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05909",
       "outcome": "pass"
     },
     {
       "seq": 172,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05723",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05909",
       "outcome": "pass"
     },
     {
       "seq": 173,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05725",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05911",
+      "outcome": "fail"
     },
     {
       "seq": 174,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05732",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05912",
+      "outcome": "fail"
     },
     {
       "seq": 175,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05733",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05913",
+      "outcome": "fail"
     },
     {
       "seq": 176,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05734",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05920",
+      "outcome": "fail"
     },
     {
       "seq": 177,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05736",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05926",
+      "outcome": "fail"
     },
     {
       "seq": 178,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05740",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05927",
+      "outcome": "fail"
     },
     {
       "seq": 179,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05743",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05928",
       "outcome": "pass"
     },
     {
       "seq": 180,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05745",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05928",
       "outcome": "pass"
     },
     {
       "seq": 181,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05748",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05929",
       "outcome": "pass"
     },
     {
       "seq": 182,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05750",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05929",
       "outcome": "pass"
     },
     {
       "seq": 183,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05755",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05931",
+      "outcome": "fail"
     },
     {
       "seq": 184,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05758",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05942",
+      "outcome": "fail"
     },
     {
       "seq": 185,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05759",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05943",
       "outcome": "pass"
     },
     {
       "seq": 186,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05764",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05943",
       "outcome": "pass"
     },
     {
       "seq": 187,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05766",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05947",
       "outcome": "pass"
     },
     {
       "seq": 188,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05767",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05947",
       "outcome": "pass"
     },
     {
       "seq": 189,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05769",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05951",
+      "outcome": "fail"
     },
     {
       "seq": 190,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05770",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05952",
+      "outcome": "fail"
     },
     {
       "seq": 191,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05775",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05954",
+      "outcome": "fail"
     },
     {
       "seq": 192,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05778",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05960",
+      "outcome": "fail"
     },
     {
       "seq": 193,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05783",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05961",
+      "outcome": "fail"
     },
     {
       "seq": 194,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05785",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05969",
+      "outcome": "fail"
     },
     {
       "seq": 195,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05787",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05974",
+      "outcome": "fail"
     },
     {
       "seq": 196,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05796",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05976",
+      "outcome": "fail"
     },
     {
       "seq": 197,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05798",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05979",
+      "outcome": "fail"
     },
     {
       "seq": 198,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05799",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05981",
+      "outcome": "fail"
     },
     {
       "seq": 199,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05803",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05987",
       "outcome": "pass"
     },
     {
       "seq": 200,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05804",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05987",
       "outcome": "pass"
     },
     {
       "seq": 201,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05805",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05991",
       "outcome": "pass"
     },
     {
       "seq": 202,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05814",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05991",
       "outcome": "pass"
     },
     {
       "seq": 203,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05816",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05993",
+      "outcome": "fail"
     },
     {
       "seq": 204,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05819",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05994",
       "outcome": "fail"
     },
     {
       "seq": 205,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05820",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-05997",
       "outcome": "pass"
     },
     {
       "seq": 206,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05832",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-05997",
       "outcome": "pass"
     },
     {
       "seq": 207,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05835",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05909",
       "outcome": "pass"
     },
     {
       "seq": 208,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05836",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05928",
       "outcome": "pass"
     },
     {
       "seq": 209,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05837",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05929",
       "outcome": "pass"
     },
     {
       "seq": 210,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05838",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05937",
       "outcome": "pass"
     },
     {
       "seq": 211,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05843",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05943",
       "outcome": "pass"
     },
     {
       "seq": 212,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05844",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05946",
       "outcome": "pass"
     },
     {
       "seq": 213,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05846",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05947",
       "outcome": "pass"
     },
     {
       "seq": 214,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05851",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05987",
       "outcome": "pass"
     },
     {
       "seq": 215,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05854",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05991",
       "outcome": "pass"
     },
     {
       "seq": 216,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05867",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-05997",
       "outcome": "pass"
     },
     {
       "seq": 217,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05870",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06077",
       "outcome": "pass"
     },
     {
       "seq": 218,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05879",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06186",
       "outcome": "pass"
     },
     {
       "seq": 219,
       "month": "2026-11",
-      "agent": "verifier",
-      "verb": "verify",
-      "object": "LIT-05888",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06188",
       "outcome": "pass"
     },
     {
       "seq": 220,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05745",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06203",
       "outcome": "pass"
     },
     {
       "seq": 221,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05745",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06234",
       "outcome": "pass"
     },
     {
       "seq": 222,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05785",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05909",
+      "outcome": "fail"
     },
     {
       "seq": 223,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05785",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05928",
+      "outcome": "fail"
     },
     {
       "seq": 224,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05723",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05929",
       "outcome": "fail"
     },
     {
       "seq": 225,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05725",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05937",
       "outcome": "fail"
     },
     {
       "seq": 226,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05732",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05943",
       "outcome": "fail"
     },
     {
       "seq": 227,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05733",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05946",
       "outcome": "fail"
     },
     {
       "seq": 228,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05734",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05947",
       "outcome": "fail"
     },
     {
       "seq": 229,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05736",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05987",
       "outcome": "fail"
     },
     {
       "seq": 230,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05740",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05991",
+      "outcome": "fail"
     },
     {
       "seq": 231,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05740",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-05997",
+      "outcome": "fail"
     },
     {
       "seq": 232,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05743",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06077",
       "outcome": "fail"
     },
     {
       "seq": 233,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05748",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06188",
+      "outcome": "fail"
     },
     {
       "seq": 234,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05748",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06203",
+      "outcome": "fail"
     },
     {
       "seq": 235,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05750",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06234",
       "outcome": "fail"
     },
     {
@@ -3368,7 +3368,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05755",
+      "object": "LIT-06004",
       "outcome": "fail"
     },
     {
@@ -3376,7 +3376,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05758",
+      "object": "LIT-06006",
       "outcome": "fail"
     },
     {
@@ -3384,55 +3384,55 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05759",
-      "outcome": "fail"
+      "object": "LIT-06007",
+      "outcome": "pass"
     },
     {
       "seq": 239,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05764",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06007",
       "outcome": "pass"
     },
     {
       "seq": 240,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05764",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06010",
       "outcome": "pass"
     },
     {
       "seq": 241,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05766",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06010",
+      "outcome": "pass"
     },
     {
       "seq": 242,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05767",
-      "outcome": "fail"
+      "object": "LIT-06013",
+      "outcome": "pass"
     },
     {
       "seq": 243,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05769",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06013",
+      "outcome": "pass"
     },
     {
       "seq": 244,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05770",
+      "object": "LIT-06017",
       "outcome": "fail"
     },
     {
@@ -3440,7 +3440,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05775",
+      "object": "LIT-06021",
       "outcome": "fail"
     },
     {
@@ -3448,7 +3448,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05778",
+      "object": "LIT-06022",
       "outcome": "fail"
     },
     {
@@ -3456,7 +3456,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05783",
+      "object": "LIT-06025",
       "outcome": "fail"
     },
     {
@@ -3464,7 +3464,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05787",
+      "object": "LIT-06026",
       "outcome": "fail"
     },
     {
@@ -3472,7 +3472,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05796",
+      "object": "LIT-06032",
       "outcome": "fail"
     },
     {
@@ -3480,7 +3480,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05798",
+      "object": "LIT-06034",
       "outcome": "pass"
     },
     {
@@ -3488,7 +3488,7 @@
       "month": "2026-11",
       "agent": "corroborator",
       "verb": "corroborate",
-      "object": "LIT-05798",
+      "object": "LIT-06034",
       "outcome": "pass"
     },
     {
@@ -3496,87 +3496,87 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05799",
-      "outcome": "fail"
+      "object": "LIT-06038",
+      "outcome": "pass"
     },
     {
       "seq": 253,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05803",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06038",
+      "outcome": "pass"
     },
     {
       "seq": 254,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05804",
-      "outcome": "pass"
+      "object": "LIT-06044",
+      "outcome": "fail"
     },
     {
       "seq": 255,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05804",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06048",
+      "outcome": "fail"
     },
     {
       "seq": 256,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05805",
-      "outcome": "pass"
+      "object": "LIT-06051",
+      "outcome": "fail"
     },
     {
       "seq": 257,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05805",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06052",
+      "outcome": "fail"
     },
     {
       "seq": 258,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05814",
-      "outcome": "fail"
+      "object": "LIT-06054",
+      "outcome": "pass"
     },
     {
       "seq": 259,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05816",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06054",
+      "outcome": "pass"
     },
     {
       "seq": 260,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05820",
-      "outcome": "pass"
+      "object": "LIT-06055",
+      "outcome": "fail"
     },
     {
       "seq": 261,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05820",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06057",
+      "outcome": "fail"
     },
     {
       "seq": 262,
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05832",
+      "object": "LIT-06059",
       "outcome": "fail"
     },
     {
@@ -3584,7 +3584,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05835",
+      "object": "LIT-06067",
       "outcome": "fail"
     },
     {
@@ -3592,7 +3592,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05836",
+      "object": "LIT-06070",
       "outcome": "fail"
     },
     {
@@ -3600,7 +3600,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05837",
+      "object": "LIT-06071",
       "outcome": "fail"
     },
     {
@@ -3608,7 +3608,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05838",
+      "object": "LIT-06073",
       "outcome": "fail"
     },
     {
@@ -3616,7 +3616,7 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05843",
+      "object": "LIT-06074",
       "outcome": "fail"
     },
     {
@@ -3624,127 +3624,127 @@
       "month": "2026-11",
       "agent": "appraiser",
       "verb": "appraise",
-      "object": "LIT-05844",
+      "object": "LIT-06076",
       "outcome": "fail"
     },
     {
       "seq": 269,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05740",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06078",
+      "outcome": "fail"
     },
     {
       "seq": 270,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05745",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06081",
+      "outcome": "fail"
     },
     {
       "seq": 271,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05748",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06095",
+      "outcome": "fail"
     },
     {
       "seq": 272,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05764",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06101",
       "outcome": "pass"
     },
     {
       "seq": 273,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05785",
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06101",
       "outcome": "pass"
     },
     {
       "seq": 274,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05798",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06107",
+      "outcome": "fail"
     },
     {
       "seq": 275,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05804",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06121",
+      "outcome": "fail"
     },
     {
       "seq": 276,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05805",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06127",
+      "outcome": "fail"
     },
     {
       "seq": 277,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05820",
-      "outcome": "pass"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06143",
+      "outcome": "fail"
     },
     {
       "seq": 278,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05740",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06149",
       "outcome": "fail"
     },
     {
       "seq": 279,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05745",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06153",
       "outcome": "fail"
     },
     {
       "seq": 280,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05748",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06154",
       "outcome": "fail"
     },
     {
       "seq": 281,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05764",
-      "outcome": "fail"
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06156",
+      "outcome": "pass"
     },
     {
       "seq": 282,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05785",
-      "outcome": "fail"
+      "agent": "corroborator",
+      "verb": "corroborate",
+      "object": "LIT-06156",
+      "outcome": "pass"
     },
     {
       "seq": 283,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05798",
+      "agent": "appraiser",
+      "verb": "appraise",
+      "object": "LIT-06157",
       "outcome": "fail"
     },
     {
@@ -3752,135 +3752,135 @@
       "month": "2026-11",
       "agent": "translator",
       "verb": "translate",
-      "object": "LIT-05804",
+      "object": "LIT-06186",
       "outcome": "fail"
     },
     {
       "seq": 285,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05805",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06007",
+      "outcome": "pass"
     },
     {
       "seq": 286,
       "month": "2026-11",
-      "agent": "translator",
-      "verb": "translate",
-      "object": "LIT-05820",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06010",
+      "outcome": "pass"
     },
     {
       "seq": 287,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05846",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06013",
+      "outcome": "pass"
     },
     {
       "seq": 288,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05851",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06034",
+      "outcome": "pass"
     },
     {
       "seq": 289,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05854",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06038",
+      "outcome": "pass"
     },
     {
       "seq": 290,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05867",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06054",
+      "outcome": "pass"
     },
     {
       "seq": 291,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05870",
-      "outcome": "fail"
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06101",
+      "outcome": "pass"
     },
     {
       "seq": 292,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05879",
+      "agent": "skeptic",
+      "verb": "review",
+      "object": "LIT-06156",
       "outcome": "pass"
     },
     {
       "seq": 293,
       "month": "2026-11",
-      "agent": "corroborator",
-      "verb": "corroborate",
-      "object": "LIT-05879",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06007",
+      "outcome": "fail"
     },
     {
       "seq": 294,
       "month": "2026-11",
-      "agent": "appraiser",
-      "verb": "appraise",
-      "object": "LIT-05888",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06010",
       "outcome": "fail"
     },
     {
       "seq": 295,
       "month": "2026-11",
-      "agent": "skeptic",
-      "verb": "review",
-      "object": "LIT-05879",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06013",
+      "outcome": "fail"
     },
     {
       "seq": 296,
       "month": "2026-11",
       "agent": "translator",
       "verb": "translate",
-      "object": "LIT-05879",
+      "object": "LIT-06034",
       "outcome": "fail"
     },
     {
       "seq": 297,
       "month": "2026-11",
-      "agent": "hypothesizer",
-      "verb": "propose",
-      "object": "WD-0101",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06038",
+      "outcome": "fail"
     },
     {
       "seq": 298,
       "month": "2026-11",
-      "agent": "tester",
-      "verb": "test",
-      "object": "WD-0101",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06054",
+      "outcome": "fail"
     },
     {
       "seq": 299,
       "month": "2026-11",
-      "agent": "hypothesizer",
-      "verb": "propose",
-      "object": "WD-0102",
-      "outcome": "pass"
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06101",
+      "outcome": "fail"
     },
     {
       "seq": 300,
       "month": "2026-11",
-      "agent": "tester",
-      "verb": "test",
-      "object": "WD-0102",
+      "agent": "translator",
+      "verb": "translate",
+      "object": "LIT-06156",
       "outcome": "fail"
     }
   ],
@@ -3918,30 +3918,30 @@
     {
       "month": "2026-11",
       "source": "medrxiv",
-      "screened": 238,
-      "relevant": 31
+      "screened": 249,
+      "relevant": 32
     },
     {
       "month": "2026-11",
       "source": "openalex",
-      "screened": 602,
-      "relevant": 112
+      "screened": 667,
+      "relevant": 128
     },
     {
       "month": "2026-11",
       "source": "pubmed",
-      "screened": 2054,
-      "relevant": 473
+      "screened": 2336,
+      "relevant": 552
     }
   ],
   "literature_pipeline": {
-    "intake": 5888,
-    "identity_verified": 1184,
-    "relevant": 1198,
-    "appraised": 1184,
-    "applies": 616,
-    "corroborated": 616,
-    "skeptic_passed": 572,
+    "intake": 6246,
+    "identity_verified": 1280,
+    "relevant": 1294,
+    "appraised": 1264,
+    "applies": 639,
+    "corroborated": 639,
+    "skeptic_passed": 595,
     "translated": 1,
     "tested_locally": 0,
     "replicated_locally": 0,
@@ -23421,7 +23421,7 @@
     },
     {
       "title": "AI Morbidity and Mortality: A Framework for Clinical AI Failure Review",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2026,
       "month": "2026-08",
       "doi": "10.48550/arxiv.2609.00076",
@@ -23487,7 +23487,7 @@
     },
     {
       "title": "Inhibitory Attention for Clinical Long-Context Reasoning: Characterizing and Mitigating Lost-in-the-Middle Effects in EHR Processing",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2026,
       "month": "2026-06",
       "doi": "10.48550/arxiv.2608.20348",
@@ -23498,7 +23498,7 @@
     },
     {
       "title": "Compositional Reasoning Depth Predicts Clinical AI Failure: Empirical Evidence Consistent with Transformer Compositionality Limits in Electronic Health Record Question Answering",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2026,
       "month": "2026-06",
       "doi": "10.48550/arxiv.2606.16890",
@@ -23586,7 +23586,7 @@
     },
     {
       "title": "Interpretability without actionability: mechanistic methods cannot correct language model errors despite near-perfect internal representations",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2026,
       "month": "2026-03",
       "doi": "10.48550/arxiv.2603.18353",
@@ -23709,8 +23709,19 @@
       "replication": null
     },
     {
+      "title": "Hybrid Adaptive Conformal Offline Reinforcement Learning for Fair Population Health Management",
+      "venue": "arXiv",
+      "year": 2025,
+      "month": "2025-09",
+      "doi": "10.48550/arxiv.2509.09772",
+      "pmid": null,
+      "peer_reviewed": false,
+      "replicated": false,
+      "replication": null
+    },
+    {
       "title": "Feasibility-Guided Fair Adaptive Offline Reinforcement Learning for Medicaid Care Management",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2025,
       "month": "2025-09",
       "doi": "10.48550/arxiv.2509.09655",
@@ -23721,21 +23732,10 @@
     },
     {
       "title": "Test-Time Learning and Inference-Time Deliberation for Efficiency-First Offline Reinforcement Learning in Care Coordination and Population Health Management",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2025,
       "month": "2025-09",
       "doi": "10.48550/arxiv.2509.16291",
-      "pmid": null,
-      "peer_reviewed": false,
-      "replicated": false,
-      "replication": null
-    },
-    {
-      "title": "Hybrid Adaptive Conformal Offline Reinforcement Learning for Fair Population Health Management",
-      "venue": "arXiv (Cornell University)",
-      "year": 2025,
-      "month": "2025-09",
-      "doi": "10.48550/arxiv.2509.09772",
       "pmid": null,
       "peer_reviewed": false,
       "replicated": false,

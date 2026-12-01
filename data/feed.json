@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-12-01",
   "synthetic": false,
   "pipeline": {
     "proposed": 102,
@@ -3945,10 +3945,572 @@
     "translated": 1,
     "tested_locally": 0,
     "replicated_locally": 0,
-    "approved": 532,
-    "published": 532
+    "approved": 547,
+    "published": 547
   },
   "literature": [
+    {
+      "id": "LIT-06234",
+      "published": "2026-11",
+      "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+      "venue": "",
+      "year": 2026,
+      "doi": "10.66977/xsci.2611.005b",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": false,
+      "source": "openalex",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety",
+        "anchor"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Directly relevant to Waymark's Anchor product (verification layer for AI outputs) and LLM safety evaluation interest. However, abstract studies synthetic fault-injected trajectories, not real Medicaid workflows or outcomes.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06188",
+      "published": "2026-11",
+      "title": "Claims-based Comparative Effectiveness Research in Psychiatry: Methodological Considerations and Practical Approaches",
+      "venue": "Clinical Psychopharmacology and Neuroscience",
+      "year": 2026,
+      "doi": "10.9758/cpn.26.1523",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "causal_methods"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Methodological review of claims-based comparative effectiveness research in psychiatry, using Korean national claims databases as examples. Its design principles (cohort definition, washout, confounding control) may inform Waymark's evaluation methods. It does not address US Medicaid managed-care populations, Waymark's programs or products, or how to implement them.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06156",
+      "published": "2026-11",
+      "title": "Cost, Outcomes, and Implementation of Community Clinical Linkage Models to Increase Female Breast and Cervical Cancer Screening",
+      "venue": "Cancers",
+      "year": 2026,
+      "doi": "10.3390/cancers18223683",
+      "pmid": "43088212",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "chw",
+        "social_needs"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "CHW-driven program in underserved populations; cost-consequence analysis relevant to Waymark's operations model. However, cancer screening is narrow; payer is unreported; no causal design limits actionability.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06101",
+      "published": "2026-11",
+      "title": "Large Language Models in Pain Medicine: Evidence Maturity and Implementation Challenges",
+      "venue": "Journal of evaluation in clinical practice",
+      "year": 2026,
+      "doi": "10.1111/jep.70760",
+      "pmid": "43094157",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Review addresses LLM safety and validation rigor, relevant to Waymark's interest in LLM safety and omission-error evaluation. However, pain medicine is not Waymark's focus; transfer to social-needs navigation and care coordination is unclear.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06077",
+      "published": "2026-11",
+      "title": "Evaluating the feasibility of a nurse-informed, context-driven large language model pipeline for social determinants of health in heart failure care",
+      "venue": "JAMIA open",
+      "year": 2026,
+      "doi": "10.1093/jamiaopen/ooag191",
+      "pmid": "43095285",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety",
+        "social_needs"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Relevant to NLP of care notes and SDOH extraction, a possible input to Waymark's signal work, not a tested product change. Limits: heart failure population, one urban health system, 90 notes, payer not reported, no Medicaid validation, feasibility only, no operational impact measured.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06054",
+      "published": "2026-11",
+      "title": "Telehealth for hypertension: A network meta-analysis of randomised controlled trials",
+      "venue": "Journal of telemedicine and telecare",
+      "year": 2026,
+      "doi": "10.1177/1357633x261506095",
+      "pmid": "43096698",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Addresses hypertension management via telehealth, not Waymark's care model (CHWs, pharmacists, therapists). RCTs in undescribed payers; transfer to Medicaid managed care unclear. No mention of social needs, complex populations, or outcomes Waymark tracks.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06034",
+      "published": "2026-11",
+      "title": "Depoliticizing access: Community health navigators as civic infrastructure in polarized public health systems",
+      "venue": "Nursing outlook",
+      "year": 2026,
+      "doi": "10.1016/j.outlook.2026.102965",
+      "pmid": "43097794",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "qualitative",
+      "verdict": "watch",
+      "programs": [
+        "chw",
+        "social_needs",
+        "care_coordination"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Analytical commentary, not an empirical study. It reviews CHW effectiveness literature and proposes a policy framework for navigator financing, governance and evaluation. It reports no new outcome data and does not study US Medicaid managed-care members, so it is a framing source rather than evidence of effect for Waymark's model.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06013",
+      "published": "2026-11",
+      "title": "The accuracy-safety trade-off of large reasoning models in clinical diagnostics",
+      "venue": "Nature communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-78520-x",
+      "pmid": "43099011",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "other",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Paper addresses LLM/LRM safety and accuracy in diagnosis—relevant to Waymark's AI safety methods interest. However, it is a benchmark study with small physician validation (15), retrospective design, and no Medicaid population or US managed care setting. Direct applicability to Waymark's operational products unclear.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06010",
+      "published": "2026-11",
+      "title": "Developing a scalable pipeline for data extraction from clinical letters through resource-efficient prompt engineering",
+      "venue": "NPJ digital medicine",
+      "year": 2026,
+      "doi": "10.1038/s41746-026-03136-w",
+      "pmid": "43099069",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "signal",
+        "anchor",
+        "causal_methods"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "NLP of clinical notes is a Waymark methods interest. The error taxonomy and Pareto frontier analyses for LLM deployment could improve signal/anchor performance, but the abstract does not test application to Medicaid population or care decisions.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06007",
+      "published": "2026-11",
+      "title": "Methods to estimate when to stop a treatment and to compare treatment durations using observational data: a methodological scoping review",
+      "venue": "BMC medical research methodology",
+      "year": 2026,
+      "doi": "10.1186/s12874-026-02997-9",
+      "pmid": "43099349",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "causal_methods"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Scoping review of methods for treatment-duration questions using observational data. Addresses causal-inference rigor relevant to Waymark's interest in quasi-experimental designs, but does not study Medicaid populations, care interventions, or programs.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-05997",
+      "published": "2026-11",
+      "title": "Bridge that Gap: Health System Perspectives on Community Health Workers Addressing Racial Disparities in Palliative Care",
+      "venue": "Journal of palliative medicine",
+      "year": 2026,
+      "doi": "10.1177/10966218261511440",
+      "pmid": "43099786",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "qualitative",
+      "verdict": "watch",
+      "programs": [
+        "chw"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Qualitative study of CHW roles in palliative care with no Medicaid population identified, no data on what actually changed, and no mechanism for Waymark's capitated care model or acute-use population.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-05991",
+      "published": "2026-11",
+      "title": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions",
+      "venue": "Brain and behavior",
+      "year": 2026,
+      "doi": "10.1002/brb3.71965",
+      "pmid": "43099980",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "behavioral_health",
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Systematic review of AI for depression screening, diagnosis and chatbot-based monitoring, relevant to Waymark's behavioral_health and AI safety work. Included studies were mostly small and retrospective, pooled estimates were not possible, and no study isolated an AI-specific effect beyond the intervention itself. The abstract does not report a Medicaid population, payer or US setting.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-05987",
+      "published": "2026-11",
+      "title": "Food as Medicine in Pregnancy: A Home‐Delivered Grocery Intervention for a High‐Risk Cohort",
+      "venue": "Maternal & child nutrition",
+      "year": 2026,
+      "doi": "10.1111/mcn.70289",
+      "pmid": "43100142",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "social_needs"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Single-arm pilot without control group limits causal inference. Population is pregnant individuals, not Waymark's core adult/pediatric Medicaid membership. Payer status unclear. Food-as-medicine model could inform Waymark's social-needs navigation but design is too preliminary.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-05928",
+      "published": "2026-11",
+      "title": "Conditional synthesis of training data for clinical NLP tasks in Spanish and English",
+      "venue": "BMC medical informatics and decision making",
+      "year": 2026,
+      "doi": "10.1186/s12911-026-03962-8",
+      "pmid": "43104459",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Addresses LLM-based synthetic data generation for clinical NLP, relevant to Waymark's interest in LLM safety and NLP of care notes. However, abstract does not describe a population, intervention, or outcome measurable in Medicaid care delivery.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-05909",
+      "published": "2026-11",
+      "title": "Leveraging Community Pharmacies to Close the CKD Testing Gap: A Quasi-experimental Implementation Feasibility Study",
+      "venue": "Health services insights",
+      "year": 2026,
+      "doi": "10.1177/11786329261490984",
+      "pmid": "43105252",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "quasi_experimental",
+      "verdict": "watch",
+      "programs": [
+        "pharmacy",
+        "chw"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Pharmacy screening feasibility study in under-resourced settings with CHW collaboration is relevant to Waymark's pharmacy program, but abstract does not report payer, insurance status, or health outcomes; lacks causal design.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
     {
       "id": "LIT-05798",
       "published": "2026-11",

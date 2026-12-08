@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-08",
   "synthetic": false,
   "pipeline": {
     "proposed": 103,
@@ -3982,10 +3982,687 @@
     "translated": 1,
     "tested_locally": 0,
     "replicated_locally": 0,
-    "approved": 547,
-    "published": 547
+    "approved": 567,
+    "published": 567
   },
   "literature": [
+    {
+      "id": "LIT-06588",
+      "published": "2026-12",
+      "title": "MedScope: Structured Clinical Optimization through Preference Estimation",
+      "venue": "arXiv",
+      "year": 2026,
+      "doi": "10.48550/arxiv.2612.05235",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": false,
+      "source": "openalex",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "MedScope addresses omission errors in LLM outputs—a known Waymark concern (Anchor product). But the abstract does not show Medicaid populations, real care workflows, or outcomes beyond reference-grounded coverage scores.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06522",
+      "published": "2026-12",
+      "title": "Artificial intelligence-related patient safety risks in nursing practice: a scoping review",
+      "venue": "BMC nursing",
+      "year": 2026,
+      "doi": "10.1186/s12912-026-05336-x",
+      "pmid": "43127554",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "This scoping review of AI safety risks in nursing practice is relevant to Waymark's LLM safety and omission-error work, especially the anchor verification layer. The evidence is sparse: 8 studies, mostly experimental or prototype, with no direct patient harm reported. Transfer to Medicaid care-coordination workflows is unclear.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06500",
+      "published": "2026-12",
+      "title": "Challenges in Electronic Health Record–Based Dementia Research: Biases, Missing Data, and Unstructured Data",
+      "venue": "Bioinformatics and biology insights",
+      "year": 2026,
+      "doi": "10.1177/11779322261509716",
+      "pmid": "43128924",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "signal",
+        "causal_methods"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Addresses EHR biases and missing data relevant to Waymark's observational causal evaluation, but focuses on dementia cohort selection in academic health system, not Medicaid population or Waymark's target populations (social needs, serious mental illness, high acute care use).",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06480",
+      "published": "2026-12",
+      "title": "Characteristics of Medicaid Enrollees With Clinically-Identified Stimulant Use Disorders, 2016–2021",
+      "venue": "Substance use & misuse",
+      "year": 2026,
+      "doi": "10.1080/10826084.2026.2771325",
+      "pmid": "43130033",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cross_sectional",
+      "verdict": "watch",
+      "programs": [
+        "behavioral_health",
+        "pharmacy"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Describes US Medicaid enrollees aged 18-64 nationally, an adult population that overlaps with Waymark's members but is not specific to WA, VA or OH and excludes children. Establishes prevalence and comorbidity patterns relevant to reach and treatment complexity. It is purely descriptive epidemiology, with no intervention or evaluation evidence.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06471",
+      "published": "2026-12",
+      "title": "The Opioid Use Disorder Cascade of Care in Medicaid: Major Treatment Gaps and Variation Across 12 States",
+      "venue": "Journal of studies on alcohol and drugs",
+      "year": 2026,
+      "doi": "10.15288/jsad.26-00230",
+      "pmid": "43130548",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "care_coordination",
+        "behavioral_health",
+        "pharmacy"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Directly describes Medicaid OUD treatment gaps and retention failures—major barriers Waymark's care coordination, behavioral health, and pharmacy programs plausibly address. State variation suggests opportunity for targeted intervention design.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06448",
+      "published": "2026-12",
+      "title": "Translating Evidence Into Policy: A State-Academic Partnership to Evaluate Community Health Worker Investment in Utah",
+      "venue": "American journal of public health",
+      "year": 2026,
+      "doi": "10.2105/ajph.2026.308851",
+      "pmid": "43131474",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "modeling",
+      "verdict": "watch",
+      "programs": [
+        "chw"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Addresses CHW program ROI and state decision-making, relevant to Waymark's CHW operations. However, abstract reports only projections and framework, not validation or outcomes data from actual implementation.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06442",
+      "published": "2026-12",
+      "title": "The impact of guaranteed income on food security: findings from a randomised controlled trial in Los Angeles, California, USA",
+      "venue": "Public health research & practice",
+      "year": 2026,
+      "doi": "10.1071/pu26001",
+      "pmid": "43131522",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "rct",
+      "verdict": "watch",
+      "programs": [
+        "social_needs"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "This RCT evidence on unconditional cash transfers and food security is rigorous. The trial enrolled Los Angeles households, and the evidence does not describe them as Medicaid or low-income. Transfer to Waymark's Medicaid managed-care population is uncertain without explicit eligibility data.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06435",
+      "published": "2026-12",
+      "title": "Large Language Models in Developmental-Behavioral Pediatrics: Failure Modes and a Framework",
+      "venue": "Pediatrics",
+      "year": 2026,
+      "doi": "10.1542/peds.2026-078032",
+      "pmid": "43132106",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "other",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "LLM safety and failure modes are relevant to Waymark's methods interest in LLM safety and omission-error evaluation. However, the paper focuses on pediatric clinical diagnosis rather than population-health programs, care coordination, or member outreach.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06396",
+      "published": "2026-12",
+      "title": "Monitoring SNAP and Food Insecurity After the One Big Beautiful Bill Act: Early Evidence from a National Longitudinal Cohort",
+      "venue": "medRxiv : the preprint server for health sciences",
+      "year": 2026,
+      "doi": "10.64898/2026.11.19.26368514",
+      "pmid": "43134698",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "social_needs"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Preprint (medRxiv) documenting social-needs trends, including food insecurity and housing/utility worry, in a national cohort of low-income adults (under twice the poverty guideline). Not a Medicaid population. It does not evaluate a Waymark program or test whether any intervention changes outcomes.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06390",
+      "published": "2026-12",
+      "title": "Quantifying Clinical Services Received by Children: Applying a Unique Measure of Clinician Work",
+      "venue": "Pediatrics open science",
+      "year": 2026,
+      "doi": "10.1542/pedsos.2026-001796",
+      "pmid": "43135396",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "behavioral_health",
+        "care_coordination"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Describes high-need pediatric subgroups and their clinician-effort profiles in all-payer claims from three states (Colorado, Massachusetts, New Hampshire). Medicaid is included but the data are not Medicaid-only. Descriptive cohort; does not test interventions or evaluate Waymark-like programs.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06353",
+      "published": "2026-12",
+      "title": "Increasing Health-Related Social Needs Screening in a Federally Qualified Health Center: A Quality Improvement Initiative",
+      "venue": "Journal of primary care & community health",
+      "year": 2026,
+      "doi": "10.1177/21501319261515606",
+      "pmid": "43138056",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "quasi_experimental",
+      "verdict": "watch",
+      "programs": [
+        "social_needs",
+        "chw"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "QI design lacks a control or comparison group, limiting causal inference. FQHC population may differ from Waymark's Medicaid managed-care members. Payer composition unknown. Screening uptake ≠ clinical or health outcomes.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06343",
+      "published": "2026-12",
+      "title": "Large Language Models in Drug-Related Substance Use Disorder Research and Care: Scoping Review",
+      "venue": "JMIR mental health",
+      "year": 2026,
+      "doi": "10.2196/92712",
+      "pmid": "43138386",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "behavioral_health",
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Scoping review of LLM applications in SUD care identifies safety gaps and urges caution before clinical deployment. Relevant to Waymark's behavioral_health and AI safety interests, but the abstract reports no Medicaid or managed-care setting; no effectiveness claims.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06341",
+      "published": "2026-12",
+      "title": "Reentry as a High-Stakes Medical Transition",
+      "venue": "Pediatric annals",
+      "year": 2026,
+      "doi": "10.3928/19382359-20261002-03",
+      "pmid": "43138475",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "qualitative",
+      "verdict": "watch",
+      "programs": [
+        "behavioral_health",
+        "care_coordination"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Describes youth leaving juvenile detention as a vulnerable group whose health care is often disrupted, and presents reentry as a pediatric care priority linked to recent federal Medicaid policy changes. The article reports no empirical findings and tests no intervention.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06340",
+      "published": "2026-12",
+      "title": "Aligning Systems, Trust, and Care Delivery for Telehealth Hypertension Program in Black Americans: A Mixed-Methods Study",
+      "venue": "Journal of public health management and practice : JPHMP",
+      "year": 2026,
+      "doi": "10.1097/phh.0000000000002502",
+      "pmid": "43138501",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "qualitative",
+      "verdict": "watch",
+      "programs": [
+        "behavioral_health",
+        "care_coordination",
+        "social_needs"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Mixed-methods study of a team-based telehealth hypertension program in two North Carolina safety-net clinics (17 Black patients, 16 staff). Its findings on trust, systemic barriers and social needs are relevant to Waymark's care-team work. Limits: small sample, hypertension focus, and payer mix not reported, so Medicaid transfer is unestablished. No causal or predictive claims.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06327",
+      "published": "2026-12",
+      "title": "Patient-reported barriers and enablers of medication adherence in heart failure: A systematic review with narrative synthesis",
+      "venue": "Research in social & administrative pharmacy : RSAP",
+      "year": 2026,
+      "doi": "10.1016/j.sapharm.2026.12.001",
+      "pmid": "43139666",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "pharmacy"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "A qualitative systematic review of patient-reported barriers to heart-failure medication adherence could inform Waymark's pharmacist-delivered adherence work. The review does not test interventions, and its abstract does not describe US Medicaid populations or report outcomes Waymark could measure.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06302",
+      "published": "2026-12",
+      "title": "Comparison of Human and Large Language Model Coded Themes in Patient Comments About Their Care Experience",
+      "venue": "Journal of patient experience",
+      "year": 2026,
+      "doi": "10.1177/23743735261507200",
+      "pmid": "43140872",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "qualitative",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Paper addresses LLM-based NLP of care feedback, relevant to Waymark's interest in LLM safety and NLP of care notes. However, population is specialty-care patients rating clinicians, not Medicaid members with social needs; setting and outcomes do not transfer directly to Waymark's care model.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06301",
+      "published": "2026-12",
+      "title": "Telemedicine in Pediatric Asthma: A Narrative Review of Evidence, Technology, Implementation, and Equity",
+      "venue": "Sage open pediatrics",
+      "year": 2026,
+      "doi": "10.1177/30502225261490412",
+      "pmid": "43140902",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "systematic_review",
+      "verdict": "watch",
+      "programs": [
+        "care_coordination",
+        "behavioral_health"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Hybrid human-plus-telemedicine model in Medicaid pediatric population resembles Waymark's care-team scaffolding. Review emphasizes implementation and equity barriers Waymark addresses. Unclear if findings apply to adult Medicaid population or asthma-specific programming.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06265",
+      "published": "2026-12",
+      "title": "Using proximal causal inference to address unmeasured confounding in a target-trial emulation: a methodological comparison on influenza vaccination and stroke",
+      "venue": "International journal of epidemiology",
+      "year": 2026,
+      "doi": "10.1093/ije/dyag255",
+      "pmid": "43142735",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "quasi_experimental",
+      "verdict": "watch",
+      "programs": [
+        "causal_methods"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Empirical test of proximal causal inference, a negative-control method for unmeasured confounding, in a target-trial emulation of flu vaccination and stroke. It is observational, uses Chinese health data, and its validity is not established against a known true effect, so it does not transfer directly to US Medicaid.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
     {
       "id": "LIT-06234",
       "published": "2026-11",
@@ -4025,6 +4702,43 @@
       }
     },
     {
+      "id": "LIT-06196",
+      "published": "2026-12",
+      "title": "Clinical text de-identification with locally deployed open-weight large language models: a real-world evaluation of discharge notes",
+      "venue": "Frontiers in Digital Health",
+      "year": 2026,
+      "doi": "10.3389/fdgth.2026.1995954",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Paper addresses LLM safety and de-identification—topics in Waymark's methods interest. But it evaluates LLM performance on a narrow task (HIPAA redaction), not impact on care delivery, member reach, or program evaluation in Medicaid populations.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
       "id": "LIT-06188",
       "published": "2026-11",
       "title": "Claims-based Comparative Effectiveness Research in Psychiatry: Methodological Considerations and Practical Approaches",
@@ -4047,6 +4761,43 @@
       "local_test": "not_testable",
       "linked_finding": null,
       "what_it_means": "Methodological review of claims-based comparative effectiveness research in psychiatry, using Korean national claims databases as examples. Its design principles (cohort definition, washout, confounding control) may inform Waymark's evaluation methods. It does not address US Medicaid managed-care populations, Waymark's programs or products, or how to implement them.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-06159",
+      "published": "2026-12",
+      "title": "CoDE: A Patient Cohort-Based Study of Evidence Coverage and Support in Diagnostic Explanations Generated by Large Language Models",
+      "venue": "Bioengineering (Basel, Switzerland)",
+      "year": 2026,
+      "doi": "10.3390/bioengineering13111325",
+      "pmid": "43088050",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Paper studies whether cited evidence in LLM diagnostic explanations supports the diagnosis, using importance-weighted coverage and joint-support checks on synthetic and clinical-record data. Relevant to Waymark's LLM safety and evaluation interest. Scope is diagnostic reasoning, not population health or Medicaid operations.",
       "action_taken": "",
       "evidence": {
         "identity_verified": true,

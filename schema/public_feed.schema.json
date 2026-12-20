@@ -248,7 +248,9 @@
             "enum": [
               "cyclic_window_interaction",
               "cyclic_window_single",
-              "stratified_rate_ratio"
+              "stratified_rate_ratio",
+              "active_comparator_tte",
+              "proximal_causal_tte"
             ]
           },
           "effect": {
@@ -265,7 +267,9 @@
                 "enum": [
                   "ratio_of_rate_ratios",
                   "late_vs_early_rate_ratio",
-                  "rate_ratio_mh"
+                  "rate_ratio_mh",
+                  "rate_ratio_ow",
+                  "rate_ratio_proximal"
                 ]
               },
               "estimate": {
@@ -292,7 +296,9 @@
               "measure": {
                 "enum": [
                   "late_vs_early_rate_ratio",
-                  "rate_ratio_mh"
+                  "rate_ratio_mh",
+                  "rate_ratio_ow",
+                  "rate_ratio_proximal"
                 ]
               },
               "estimate": {
@@ -514,7 +520,9 @@
             "enum": [
               "cyclic_window_interaction",
               "cyclic_window_single",
-              "stratified_rate_ratio"
+              "stratified_rate_ratio",
+              "active_comparator_tte",
+              "proximal_causal_tte"
             ]
           },
           "tags": {
@@ -528,6 +536,8 @@
             "enum": [
               "invalid_spec",
               "insufficient_data",
+              "failed_balance",
+              "weak_proxy",
               "underpowered",
               "not_significant",
               "failed_replication",

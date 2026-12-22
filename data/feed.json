@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-22",
   "synthetic": false,
   "pipeline": {
     "proposed": 115,
@@ -4147,10 +4147,383 @@
     "translated": 1,
     "tested_locally": 0,
     "replicated_locally": 0,
-    "approved": 582,
-    "published": 582
+    "approved": 592,
+    "published": 592
   },
   "literature": [
+    {
+      "id": "LIT-07180",
+      "published": "2026-12",
+      "title": "SHAPE-AI: expert-informed development and content validation of the survey of human performance evaluation for AI in healthcare",
+      "venue": "npj Digital Medicine",
+      "year": 2026,
+      "doi": "10.1038/s41746-026-03537-x",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "anchor"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "SHAPE-AI is a 10-item survey designed to track how clinical AI affects clinician performance. It was content-validated by expert panels only. It may bear on Waymark's anchor verification layer. The abstract reports no testing in Medicaid settings, with Waymark care-team workflows, or validity evidence beyond expert review.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-07161",
+      "published": "2026-12",
+      "title": "An Intelligent Reference Architecture for Automated Healthcare Documentation and Workflow Management",
+      "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+      "year": 2026,
+      "doi": "10.32628/cseit2612659",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "The paper proposes design mechanisms aimed at LLM omission and hallucination, including governance, audit trails and human review of low-confidence outputs. It is relevant to Waymark's AI-safety work and Anchor product. However, the abstract reports no empirical outcomes from real Medicaid workflows, only design principles and cited ambient-scribe literature.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-07157",
+      "published": "2026-12",
+      "title": "Comparison of rule-based, machine learning, and large language model approaches for extracting adverse events from electronic health record notes in oncology clinical trials",
+      "venue": "Journal of Clinical and Translational Science",
+      "year": 2026,
+      "doi": "10.1017/cts.2026.10900",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "cross_sectional",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Paper addresses LLM hallucinations and NLP for clinical note extraction—relevant to Waymark's interest in LLM safety and NLP of care notes. However, oncology trial setting and adverse-event focus do not directly transfer to Medicaid population health or Waymark's care programs.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-07156",
+      "published": "2026-12",
+      "title": "Beyond accuracy: energy- and calibration-constrained model selection for reliable drug safety natural language processing",
+      "venue": "Artificial Intelligence in Health",
+      "year": 2026,
+      "doi": "10.36922/aih026370139",
+      "pmid": null,
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Methods paper on choosing NLP models for drug-review screening under energy limits and calibration constraints, with calibration tested on an external corpus. It touches on Waymark's interest in NLP safety evaluation, but it does not test LLMs or omission errors. Its data are patient drug reviews, not Medicaid care notes, so transfer to Waymark's clinical workflows is unclear.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-07135",
+      "published": "2026-12",
+      "title": "Food-Is-Medicine Intervention for DASH Adherence and Blood Pressure: The THRIVE Pilot Randomized Clinical Trial",
+      "venue": "JAMA Network Open",
+      "year": 2026,
+      "doi": "10.1001/jamanetworkopen.2026.49504",
+      "pmid": "43203477",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "openalex",
+      "design": "rct",
+      "verdict": "watch",
+      "programs": [
+        "social_needs",
+        "chw"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "The abstract does not report payer or insurance status. Maryland community sites may or may not serve Medicaid managed-care members. No transfer argument bridges this setting to US Medicaid managed care.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
+    {
+      "id": "LIT-07005",
+      "published": "2026-12",
+      "title": "Evaluating large language models for selected public health research and practice tasks: A 100-question benchmark of reliability, workflow-assisted recoverability, and correct source-grounded abstention",
+      "venue": "Digital health",
+      "year": 2026,
+      "doi": "10.1177/20552076261490808",
+      "pmid": "43214207",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "methods",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Directly addresses LLM reliability and abstention, relevant to Waymark's AI safety methods interest. No evaluation of Medicaid populations, care coordination workflows, or health outcomes. Methods benchmark only.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06972",
+      "published": "2026-12",
+      "title": "Unmet social needs and psychological distress among U.S. Adults with diabetes",
+      "venue": "Diabetes research and clinical practice",
+      "year": 2026,
+      "doi": "10.1016/j.diabres.2026.113743",
+      "pmid": "43216779",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cross_sectional",
+      "verdict": "watch",
+      "programs": [
+        "social_needs",
+        "behavioral_health"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Cross-sectional design cannot infer causation or treatment effect. Payer unknown; sample not confirmed Medicaid. Association data may inform screening but does not validate intervention effectiveness for Waymark's model.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06971",
+      "published": "2026-12",
+      "title": "Optimizing residential treatment for substance use disorders: Characteristics of residential treatment recipients and facility-level variation in use of medications and integrated psychiatric care",
+      "venue": "Journal of substance use and addiction treatment",
+      "year": 2026,
+      "doi": "10.1016/j.josat.2026.210177",
+      "pmid": "43216809",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "pharmacy",
+        "care_coordination"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Directly Medicaid, but focuses on residential SUD treatment—Waymark's scope in this setting is unclear. Documents underuse of evidence-based medications and facility-level variation; variation itself could inform targeting, but the abstract does not propose or test an intervention.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06966",
+      "published": "2026-12",
+      "title": "Engagement with a diabetes mHealth program: Longitudinal patterns and impact of phone coaching",
+      "venue": "Digital health",
+      "year": 2026,
+      "doi": "10.1177/20552076261502637",
+      "pmid": "43217095",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "cohort",
+      "verdict": "watch",
+      "programs": [
+        "compass"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "Studies mHealth text engagement and coaching timing, relevant to Compass SMS navigator. But population is diabetes-specific, payer unclear, and design does not test health outcomes or intervention impact on care delivery.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": false
+      }
+    },
+    {
+      "id": "LIT-06951",
+      "published": "2026-12",
+      "title": "Enhancing patient-centered narrative analysis using AI: A hybrid framework for mapping decisional influence",
+      "venue": "Digital health",
+      "year": 2026,
+      "doi": "10.1177/20552076261502477",
+      "pmid": "43217207",
+      "arxiv_id": null,
+      "peer_reviewed": true,
+      "source": "pubmed",
+      "design": "qualitative",
+      "verdict": "watch",
+      "programs": [
+        "ai_safety"
+      ],
+      "corroboration": {
+        "supports": null,
+        "refutes": null
+      },
+      "local_test": "not_testable",
+      "linked_finding": null,
+      "what_it_means": "NLP/LLM narrative analysis could inform Signal or Compass. But this is a qualitative interview study of 70 adults with cancer or diabetes, not Medicaid managed-care members; payer not stated. No care-team workflow, intervention, or outcome was tested.",
+      "action_taken": "",
+      "evidence": {
+        "identity_verified": true,
+        "retracted": false,
+        "clinician_reviewed": true
+      },
+      "waymark_authored": false,
+      "audit": {
+        "family": "anthropic",
+        "verdict": "pass",
+        "month": "2026-12",
+        "revised": true
+      }
+    },
     {
       "id": "LIT-06914",
       "published": "2026-12",
